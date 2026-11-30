@@ -7,8 +7,8 @@
 #
 # Cloudflare Pages project `bumelerze-atlas` (atlas.bumelerze.com, B2.4,
 # 2026-11) runs this as its build command, output directory `_site`, on every
-# push to main. The GitHub Pages copy (.github/workflows/deploy-pages.yml)
-# assembles the same tree without _headers while old links still point there.
+# push to main. The former GitHub Pages copy stopped receiving products on
+# 2026-11-30; its last deploy stays served so old links keep working.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 rm -rf _site

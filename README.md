@@ -10,7 +10,8 @@ typically every few hours; not a rapid-response channel.
 Served at <https://atlas.bumelerze.com> (Cloudflare Pages, from this
 repository; since 2026-11). Every file keeps its path, so an address under
 the former <https://peshawa-lh.github.io/bumelerze-atlas/> names the same
-file there.
+file there. That former address stopped receiving new products on
+2026-11-30 and keeps the copy of that day.
 
 ## Layout
 
