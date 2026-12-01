@@ -177,7 +177,7 @@
         "risk_grid": "https://atlas.bumelerze.com/events/bml202603gc/v6/damage_grid.json",
         "risk_summary": "https://atlas.bumelerze.com/events/bml202603gc/v6/risk_summary.json"
       },
-      "published_at": "2026-12-01T10:42:54.641887+00:00",
+      "published_at": "2026-12-01T10:42:53.488434+00:00",
       "review_status": "automatic",
       "version": 6
     }
