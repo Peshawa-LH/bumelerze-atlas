@@ -2118,13 +2118,28 @@
     {
       "event_key": "bml202603gc",
       "index_path": "events/bml202603gc/index.json",
-      "latest_version": 6
+      "latest_version": 8
     },
     {
       "event_key": "bml202603gg",
       "index_path": "events/bml202603gg/index.json",
       "latest_version": 1
+    },
+    {
+      "event_key": "bml202603gm",
+      "index_path": "events/bml202603gm/index.json",
+      "latest_version": 1
+    },
+    {
+      "event_key": "bml202603go",
+      "index_path": "events/bml202603go/index.json",
+      "latest_version": 1
+    },
+    {
+      "event_key": "bml202603gv",
+      "index_path": "events/bml202603gv/index.json",
+      "latest_version": 1
     }
   ],
-  "generated_at": "2026-12-01T10:42:58.613536+00:00"
+  "generated_at": "2026-12-01T21:41:19.617719+00:00"
 }
