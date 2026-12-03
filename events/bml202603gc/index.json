@@ -270,6 +270,36 @@
       "published_at": "2026-12-02T03:24:14.000182+00:00",
       "review_status": "automatic",
       "version": 9
+    },
+    {
+      "engine_version": {
+        "config_hash": "09a6a04fa72f",
+        "ems_model": "Zaniniandhofer19",
+        "engine": "forward",
+        "engine_chain": "gmpe_forward",
+        "engine_commit": "b120290f9899a8beadcc2d1fc3bf68a38f16030a",
+        "engine_ref": "b120290f9899a8beadcc2d1fc3bf68a38f16030a",
+        "gsim_branches": "CY14,ASB14,BSSA14,KALE15",
+        "mmi_model": "WordenEtAl12",
+        "openquake_pin": "openquake.engine==3.26.2",
+        "service_version": "26.2.5"
+      },
+      "products": {
+        "contour_bands": "https://atlas.bumelerze.com/events/bml202603gc/v10/bands_mi.json",
+        "contours": "https://atlas.bumelerze.com/events/bml202603gc/v10/cont_mi.json",
+        "metadata": "https://atlas.bumelerze.com/events/bml202603gc/v10/info.json",
+        "raster": "https://atlas.bumelerze.com/events/bml202603gc/v10/grid.json",
+        "report": "https://atlas.bumelerze.com/events/bml202603gc/v10/report.pdf",
+        "risk_areas": "https://atlas.bumelerze.com/events/bml202603gc/v10/areas.json",
+        "risk_contour_bands": "https://atlas.bumelerze.com/events/bml202603gc/v10/bands_damage.json",
+        "risk_contours": "https://atlas.bumelerze.com/events/bml202603gc/v10/cont_damage.json",
+        "risk_districts": "https://atlas.bumelerze.com/events/bml202603gc/v10/districts.json",
+        "risk_grid": "https://atlas.bumelerze.com/events/bml202603gc/v10/damage_grid.json",
+        "risk_summary": "https://atlas.bumelerze.com/events/bml202603gc/v10/risk_summary.json"
+      },
+      "published_at": "2026-12-03T03:21:33.709484+00:00",
+      "review_status": "automatic",
+      "version": 10
     }
   ]
 }
