@@ -2363,13 +2363,18 @@
     {
       "event_key": "bml202603md",
       "index_path": "events/bml202603md/index.json",
-      "latest_version": 4
+      "latest_version": 6
     },
     {
       "event_key": "bml202603me",
       "index_path": "events/bml202603me/index.json",
       "latest_version": 1
+    },
+    {
+      "event_key": "bml202603mn",
+      "index_path": "events/bml202603mn/index.json",
+      "latest_version": 1
     }
   ],
-  "generated_at": "2026-12-09T04:55:21.270721+00:00"
+  "generated_at": "2026-12-09T10:42:35.763619+00:00"
 }
