@@ -43,7 +43,7 @@
         "metadata": "https://atlas.bumelerze.com/events/bml202603nw/v2/info.json",
         "raster": "https://atlas.bumelerze.com/events/bml202603nw/v2/grid.json"
       },
-      "published_at": "2026-12-11T01:14:08.884504+00:00",
+      "published_at": "2026-12-11T01:14:08.369215+00:00",
       "review_status": "automatic",
       "version": 2
     },
@@ -66,7 +66,7 @@
         "metadata": "https://atlas.bumelerze.com/events/bml202603nw/v3/info.json",
         "raster": "https://atlas.bumelerze.com/events/bml202603nw/v3/grid.json"
       },
-      "published_at": "2026-12-11T01:14:16.704308+00:00",
+      "published_at": "2026-12-11T01:14:16.217369+00:00",
       "review_status": "automatic",
       "version": 3
     }
