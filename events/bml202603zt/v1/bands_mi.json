@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"value": 2.0, "units": "ems", "min_area_cells": 2.0}, "geometry": {"type": "MultiPolygon", "coordinates": [[[[42.56197, 38.06619], [44.87263, 38.06619], [44.87263, 39.86281], [42.56197, 39.86281], [42.56197, 38.06619]]]]}}], "epicenter": {"lat": 38.9645, "lon": 43.7173}}
