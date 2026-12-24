@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"value": 2.0, "units": "ems"}, "geometry": {"type": "MultiLineString", "coordinates": [[[43.6597, 39.10294], [43.63827, 39.0863], [43.6597, 39.06966], [43.68113, 39.0863], [43.6597, 39.10294]]]}}], "epicenter": {"lat": 39.0863, "lon": 43.6597}}
