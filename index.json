@@ -6848,7 +6848,7 @@
     {
       "event_key": "bml2027000b",
       "index_path": "events/bml2027000b/index.json",
-      "latest_version": 1
+      "latest_version": 2
     },
     {
       "event_key": "bml2027000d",
@@ -6886,5 +6886,5 @@
       "latest_version": 1
     }
   ],
-  "generated_at": "2027-01-01T09:50:04.960229+00:00"
+  "generated_at": "2027-01-01T10:56:06.104480+00:00"
 }
